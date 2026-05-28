@@ -1,0 +1,101 @@
+.graficos-lado-a-lado {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 20px 0;
+  }
+  
+  .graficos-lado-a-lado canvas {
+    max-width: 300px; // ou o tamanho que você quiser, ex: 250px
+    height: 200px !important; // força uma altura menor
+  }
+  .clima-info {
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  .clima-info img {
+    width: 80px;
+    height: 80px;
+  }
+  /* Cores diferentes para cada clima */
+  body.clima-sol {
+    background: linear-gradient(to bottom, #fceabb, #f8b500); /* Sol */
+    color: #000;
+  }
+  
+  body.clima-chuva {
+    background: linear-gradient(to bottom, #4b79a1, #283e51); /* Chuva */
+    color: #fff;
+  }
+  
+  body.clima-nublado {
+    background: linear-gradient(to bottom, #bdc3c7, #2c3e50); /* Nublado */
+    color: #fff;
+  }
+
+  :host {
+    --background: #f5f5dc;
+  }
+  
+  ion-content {
+    --background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+  }
+  
+  
+  .painel-impactante {
+  text-align: center;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  padding: 20px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.painel-impactante h2 {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+  color: #2c3e50;
+}
+
+.painel-impactante h3 {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #34495e;
+  font-weight: 400;
+}
+
+.info-clima {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.destaque {
+  background-color: #ffffffdd;
+  border-radius: 12px;
+  padding: 10px 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  text-align: center;
+  min-width: 120px;
+  transition: transform 0.3s ease;
+}
+
+.destaque:hover {
+  transform: scale(1.05);
+}
+
+.destaque strong {
+  font-size: 1.6rem;
+  color: #2c3e50;
+}
+
+.legenda {
+  display: block;
+  font-size: 0.9rem;
+  color: #7f8c8d;
+}
+
+  

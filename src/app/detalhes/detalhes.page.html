@@ -1,0 +1,71 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>🌦️ Detalhes do Clima</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <div class="painel-impactante" *ngIf="weather">
+    <h2>📍 {{ weather.name }}</h2>
+    <h3>☁️ {{ weather.weather[0].description | titlecase }}</h3>
+  
+    <div class="info-clima">
+      <div class="destaque">
+        🌡️ <strong>{{ weather.main.temp }}°C</strong>
+        <span class="legenda">Temperatura</span>
+      </div>
+  
+      <div class="destaque">
+        🤒 <strong>{{ weather.main.feels_like }}°C</strong>
+        <span class="legenda">Sensação</span>
+      </div>
+  
+      <div class="destaque">
+        💧 <strong>{{ weather.main.humidity }}%</strong>
+        <span class="legenda">Umidade</span>
+      </div>
+  
+      <div class="destaque">
+        🌬️ <strong>{{ weather.wind.speed }} m/s</strong>
+        <span class="legenda">Vento</span>
+      </div>
+    </div>
+  </div>
+  
+
+  <!-- <div class="clima-container">
+
+    <ion-card *ngIf="weather" class="clima-card">
+      <ion-card-header>
+        <ion-card-title class="titulo-cidade">
+          📍 {{ weather.name }}
+        </ion-card-title>
+        <p class="descricao">
+          {{ weather.weather[0].description | titlecase }}
+        </p>
+      </ion-card-header>
+
+      <ion-card-content>
+        <p>🌡️ <strong>Temperatura:</strong> {{ weather.main.temp }} °C</p>
+        <p>🤒 <strong>Sensação:</strong> {{ weather.main.feels_like }} °C</p>
+        <p>💧 <strong>Umidade:</strong> {{ weather.main.humidity }}%</p>
+        <p>🌬️ <strong>Vento:</strong> {{ weather.wind.speed }} m/s</p>
+      </ion-card-content>
+    </ion-card>
+
+    <ion-card *ngIf="!weather">
+      <ion-card-content>
+        Nenhuma informação de clima encontrada 😢
+      </ion-card-content>
+    </ion-card> -->
+
+  <!-- </div> -->
+  <div class="graficos-lado-a-lado">
+    <canvas id="graficoClimaAtual"></canvas>
+    <canvas id="graficoUmidade"></canvas>
+  </div>
+
+  
+
+</ion-content>

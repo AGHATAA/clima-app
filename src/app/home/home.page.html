@@ -1,0 +1,25 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>☁️ Clima Atual</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <div class="home-wrapper">
+    <div class="home-card">
+      <ion-icon name="partly-sunny-outline" class="weather-icon"></ion-icon>
+      <h1 class="main-title">Consulte a Previsão</h1>
+      <p class="subtitle">Digite o nome da cidade ou sigla do estado</p>
+
+      <ion-item lines="none" class="input-card">
+        <ion-icon slot="start" name="search-outline"></ion-icon>
+        <ion-input [(ngModel)]="cidade" placeholder="Ex: São Paulo ou SP"></ion-input>
+      </ion-item>
+
+      <ion-button expand="block" class="search-btn" (click)="PesquisaDeClima()">
+        <ion-icon name="cloudy-night-outline" slot="start"></ion-icon>
+        Ver Clima
+      </ion-button>
+    </div>
+  </div>
+</ion-content>

@@ -1,0 +1,74 @@
+ion-content {
+  --background: linear-gradient(to right, #83a4d4, #b6fbff);
+}
+
+.home-wrapper {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.home-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 40px 25px;
+  width: 100%;
+  max-width: 380px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+.weather-icon {
+  font-size: 3.5rem;
+  color: #ffffff;
+  margin-bottom: 10px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.main-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #140505;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #06090a;
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+}
+
+.input-card {
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+  margin-bottom: 20px;
+  color: #fff;
+  --color: #fff;
+}
+
+ion-input {
+  color: #1b0e0e;
+}
+
+.search-btn {
+  --background: #1e90ff;
+  --background-activated: #156ec7;
+  --color: #1a0e0e;
+  --border-radius: 16px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  box-shadow: 0 6px 16px rgba(30, 144, 255, 0.5);
+}
